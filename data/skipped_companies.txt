@@ -51,7 +51,7 @@ Digit Insurance (greenhouse/godigit): HTTP 404
 PolicyBazaar (greenhouse/policybazaar): HTTP 404
 Lenskart (greenhouse/lenskart): HTTP 404
 Curefoods (lever/curefoods): HTTP 404
-HackerEarth (lever/hackerearth): HTTP 404
+HackerEarth (lever/hackerearth): HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)
 Uplers (lever/uplers): HTTP 404
 Deqode (lever/deqode): HTTP 404
 Springworks (lever/springworks): HTTP 404
